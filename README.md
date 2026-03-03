@@ -1,5 +1,6 @@
 # Coshe-Juices
 
+<img width="1465" height="801" alt="image" src="https://github.com/user-attachments/assets/77eb97d0-33f4-44d2-aef4-fa06fdcc8a55" />
 
 A vibrant and modern e-commerce website designed to showcase premium juice products while delivering a clean, responsive, and user-friendly shopping experience.
 
